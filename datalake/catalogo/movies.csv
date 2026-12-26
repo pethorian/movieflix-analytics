@@ -1,0 +1,74 @@
+movie_id,title,genre,year
+1,Central do Brasil,Drama,1998
+2,Cidade de Deus,Drama,2002
+3,Ainda Estou Aqui,Drama,2024
+4,The Godfather,Drama,1972
+5,The Shawshank Redemption,DRAMA,1994
+6,Forrest Gump,Drama,1994
+7,Parasite,Drama,2019
+8,Whiplash,Drama,2014
+9,Schindler's List,Drama,1993
+10,Fight Club,DRAMA,1999
+11,Bacurau,Drama,2019
+12,The Green Mile,Drama,1999
+13,Tropa de Elite,Ação,2007
+14,Mad Max: Fury Road,Ação,2015
+15,The Dark Knight,Ação,2008
+16,Gladiator,Ação,2000
+17,Die Hard,ACAO,1988
+18,John Wick,Ação,2014
+19,Kill Bill: Vol. 1,Ação,2003
+20,Top Gun: Maverick,Ação,2022
+21,Terminator 2: Judgment Day,Ação,1991
+22,Mission: Impossible - Fallout,ACAO,2018
+23,Black Panther,Ação,2018
+24,Casino Royale,Ação,2006
+25,O Auto da Compadecida,Comédia,2000
+26,Minha Mãe é uma Peça,Comédia,2013
+27,Superbad,Comédia,2007
+28,The Hangover,Comédia,2009
+29,Groundhog Day,COMÉDIA,1993
+30,The Grand Budapest Hotel,Comédia,2014
+31,Some Like It Hot,Comédia,1959
+32,Mean Girls,Comédia,2004
+33,The Big Lebowski,Comédia,1998
+34,Home Alone,COMÉDIA,1990
+35,Barbie,Comédia,2023
+36,School of Rock,Comédia,2003
+37,The Matrix,Ficção Científica,1999
+38,Interstellar,Ficção Científica,2014
+39,Inception,Ficção Científica,2010
+40,Blade Runner,Ficção Científica,1982
+41,Arrival,ficcao cientifica,2016
+42,Dune,Ficção Científica,2021
+43,2001: A Space Odyssey,Ficção Científica,1968
+44,Back to the Future,Ficção Científica,1985
+45,Ex Machina,Ficção Científica,2014
+46,Jurassic Park,ficcao cientifica,1993
+47,District 9,Ficção Científica,2009
+48,The Martian,Ficção Científica,2015
+49,O Menino e o Mundo,Animação,2013
+50,Toy Story,Animação,1995
+51,Spirited Away,Animação,2001
+52,Up,Animação,2009
+53,The Lion King,animacao,1994
+54,Coco,Animação,2017
+55,WALL·E,Animação,2008
+56,Shrek,Animação,2001
+57,Finding Nemo,Animação,2003
+58,Inside Out,animacao,2015
+59,Spider-Man: Into the Spider-Verse,Animação,2018
+60,Ratatouille,Animação,2007
+61,The Exorcist,Terror,1973
+62,The Shining,Terror,1980
+63,Get Out,Terror,2017
+64,Hereditary,Terror,2018
+65,Alien,TERROR,1979
+66,A Quiet Place,Terror,2018
+67,The Conjuring,Terror,2013
+68,Psycho,Terror,1960
+69,Halloween,Terror,1978
+70,It,TERROR,2017
+71,The Witch,Terror,2015
+72,Scream,Terror,1996
+73,Filme sem gênero,NULL,2020

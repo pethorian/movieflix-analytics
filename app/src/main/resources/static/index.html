@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MovieFlix Analytics</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>MovieFlix</h1>
+  <nav><a href="#catalogo">Filmes</a><a href="#insights">Insights</a></nav>
+</header>
+<main>
+  <section id="catalogo">
+    <h2>Filmes</h2>
+    <div class="formularios">
+      <form id="form-filme">
+        <h3>Cadastrar filme</h3>
+        <label>Título <input name="titulo" required maxlength="200"></label>
+        <label>Gênero
+          <select name="genero" required>
+            <option>Ação</option><option>Animação</option><option>Comédia</option>
+            <option>Drama</option><option>Ficção Científica</option><option>Terror</option>
+          </select>
+        </label>
+        <label>Ano <input name="ano" type="number" min="1888" max="2100" required></label>
+        <button>Cadastrar filme</button>
+      </form>
+      <form id="form-usuario">
+        <h3>Cadastrar usuário</h3>
+        <label>Nome <input name="nome" required maxlength="100"></label>
+        <label>Ano de nascimento <input name="anoNascimento" type="number" min="1900" max="2100" required></label>
+        <label>País <input name="pais" required maxlength="60" value="Brasil"></label>
+        <button>Cadastrar usuário</button>
+      </form>
+      <form id="form-avaliacao">
+        <h3>Avaliar filme</h3>
+        <label>Filme <select name="filmeId" required></select></label>
+        <label>Usuário <select name="usuarioId" required></select></label>
+        <label>Nota
+          <select name="nota"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+        </label>
+        <button>Enviar avaliação</button>
+      </form>
+    </div>
+    <p id="aviso" role="status"></p>
+    <div id="lista-filmes" class="tabela"></div>
+  </section>
+
+  <section id="insights">
+    <h2>Insights do Data Mart</h2>
+    <p class="nota">Atualizados a cada execução do ETL: <code>docker compose run --rm etl</code></p>
+    <div id="paineis"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

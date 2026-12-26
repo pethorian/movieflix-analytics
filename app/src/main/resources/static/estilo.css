@@ -1,0 +1,28 @@
+:root { --fundo: #f6f5f2; --cartao: #fff; --texto: #1f2328; --suave: #5d646d; --linha: #dcdad4; --marca: #9b1c31; }
+@media (prefers-color-scheme: dark) {
+  :root { --fundo: #16181b; --cartao: #1f2226; --texto: #eceae6; --suave: #a4abb3; --linha: #363a40; --marca: #f0899a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.5 system-ui, sans-serif; }
+header { display: flex; gap: 2rem; align-items: baseline; padding: 1rem max(1rem, calc(50vw - 34rem)); border-bottom: 1px solid var(--linha); }
+h1 { margin: 0; font-size: 1.4rem; color: var(--marca); }
+h2 { margin: 2rem 0 1rem; }
+h3 { margin: 0 0 .75rem; font-size: 1rem; }
+nav { display: flex; gap: 1rem; }
+a { color: inherit; }
+main { max-width: 70rem; margin: auto; padding: 0 1rem 3rem; }
+.formularios, #paineis { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
+form, .painel { background: var(--cartao); border: 1px solid var(--linha); border-radius: 8px; padding: 1rem; min-width: 0; }
+#paineis { grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); }
+.painel.largo { grid-column: 1 / -1; }
+label { display: block; margin-bottom: .75rem; font-size: .9rem; color: var(--suave); }
+input, select { display: block; width: 100%; margin-top: .2rem; padding: .5rem; font: inherit; color: var(--texto); background: var(--fundo); border: 1px solid var(--linha); border-radius: 6px; }
+button { padding: .55rem 1rem; font: inherit; font-weight: 600; color: var(--cartao); background: var(--marca); border: 0; border-radius: 6px; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--marca); outline-offset: 2px; }
+.tabela { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { padding: .4rem .6rem .4rem 0; text-align: left; border-bottom: 1px solid var(--linha); }
+th { color: var(--suave); font-weight: 500; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.nota { color: var(--suave); }
+#aviso { min-height: 1.5rem; }
