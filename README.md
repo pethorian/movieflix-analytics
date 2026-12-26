@@ -120,7 +120,7 @@ A cada push na `main` e a cada pull request, o GitHub Actions:
 2. faz o build das imagens Docker;
 3. sobe tudo com o Compose e roda `smoke-test.sh`, que cadastra e avalia um filme pelo Nginx, executa o ETL e confere se o dado chegou ao DW;
 4. roda as consultas analíticas;
-5. na `main`, publica `movieflix-analytics` e `movieflix-etl` no Docker Hub, com as tags do commit e `latest`.
+5. na `main`, publica [`pethoriano/movieflix-analytics`](https://hub.docker.com/r/pethoriano/movieflix-analytics) e [`pethoriano/movieflix-etl`](https://hub.docker.com/r/pethoriano/movieflix-etl) no Docker Hub, com as tags do commit e `latest`.
 
 A publicação precisa dos secrets `DOCKERHUB_USER` e `DOCKERHUB_TOKEN` em **Settings > Secrets and variables > Actions**. Sem eles, o pipeline pula essa etapa e mostra um aviso.
 
